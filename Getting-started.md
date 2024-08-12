@@ -28,21 +28,38 @@ The project template provides ready-to-use a source engine project in `hammer_pr
 
 Open Hammer++ and open `Game Configuration` (Tools -> Options):
 1. Click `Edit` near the `Configuration` field and create a new project.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/57749ba1-c52b-4f37-8f7b-30c65c25de9c" /> <br />
+<img src="https://github.com/user-attachments/assets/903b558c-869d-4ef0-8da0-2ac924013bd7" />
+</p>
+
 2. Set Game Executable Directory - `<your-project-path>`
 3. Set Game Directory - `<your-project-path>\hammer_project`
 4. Set Hammer VMF Directory - `\<your-project-path>\hammer_project\mapsrc`
 5. Set Prefab Directory - `\<your-project-path>\hammer_project\mapsrc\prefabs`
 6. Add required FGD - base.fgd and halflife2.fgd (and your custom fgd as well)
 
+<p align="center">
+<img src="https://github.com/user-attachments/assets/e3c9f7e2-3bb8-49d3-86b3-d6581bcbb73b" />
+</p>
+
 Restart Hammer++
 
 ## Test a map
 During map creation you'll be able to test it as you would test it on Source Engine by click `Run map` button. But first you need to add a configuration. Open `Run map` window in Expert mode and do following steps:
-1. Create a new build configuration by click `Edit` and give it a name ("GodotVMF" for example)
+1. Create a new build configuration by click `Edit` and give it a name ("GodotVMF" for example)  
+
+![image](https://github.com/user-attachments/assets/7d1399e1-010a-427c-9beb-b97a5628f153)  
+![image](https://github.com/user-attachments/assets/d7076ca3-e39a-4c95-978e-30ea03ed85b1)
+
 2. Add a command by click `New`
 3. In Command field type `godot`
 4. In Parameters field type `scenes/map.tscn --path $exedir --vmf $file -v`  
   4.1. In case you want to build the map into a `Scene` add `--build` flag. It will create a ready scene in `scenes` folder.
+
+![image](https://github.com/user-attachments/assets/52777505-ba9a-4d68-a562-493200630c99)
+
 5. That's it! Now you can run your map by pressing F9 and selecting the created build configuration.
 
 ## Build a map
