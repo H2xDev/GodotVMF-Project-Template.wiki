@@ -1,1 +1,4 @@
-[Getting Started](Getting-started)
+- [Home](./..)
+- [Getting Started](./Getting-started)
+- [Supported entities](./Supported-entities)
+- [Development pipelines for Materials](./Development-pipelines-for-Materials)
