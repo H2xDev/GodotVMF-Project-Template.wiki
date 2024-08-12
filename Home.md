@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-This project allows you start working on your game with the Source Engine development pipeline by using <a href="https://ficool2.github.io/HammerPlusPlus-Website/">Hammer++</a>
+The project template is a starting point for creating a new Godot project with using Source Engine development pipeline. It includes a basic project structure, a sample map, and scripts to get you started.
 </p>
 
 # Contents
