@@ -29,6 +29,6 @@ Assume you want to add some music to the map. Create an entity called `ambient_g
 
 ![image](https://github.com/user-attachments/assets/fb5fc28c-2014-4929-bd36-cecb83815c1a)
 
-Click browser and Hammer will open the sounds browser. In `Sound type` field select `Raw` and you'll be able to see all sound you added in the project.  
+Click `Browse` and Hammer will open the sounds browser. In `Sound type` field select `Raw` and you'll be able to see all sound you added in the project.  
 
 ![image](https://github.com/user-attachments/assets/bb5dd64f-f1aa-471a-977c-3e715cddfaeb)
