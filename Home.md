@@ -13,3 +13,4 @@ The project template is a starting point for creating a new Godot project with u
 - [Supported entities](./Supported-entities)
 - [Development pipelines for Materials](./Development-pipelines-for-Materials)
 - [Working with sounds](./Working-with-sounds)
+- [Mapping Notes](./Mapping-Notes)
