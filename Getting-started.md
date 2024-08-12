@@ -63,7 +63,7 @@ During map creation you'll be able to test it as you would test it on Source Eng
 5. That's it! Now you can run your map by pressing F9 and selecting the created build configuration.
 
 ## Build a map
-If case you finished your map you'll need to finalize it by baking lightmaps and so on. Since `LightmapGI` doesn't have [exposed method for baking lightsmaps](https://github.com/godotengine/godot-proposals/issues/8656) in runtime you should do it manually:
+In case you finished your map you'll need to finalize it by baking lightmaps and so on. Since `LightmapGI` doesn't have [exposed method for baking lightsmaps](https://github.com/godotengine/godot-proposals/issues/8656) in runtime you should do it manually:
 1. Build a map with `--build` parameter. It'll create a scene with imported map and `LightmapGI` node in the tree.
 2. Open the built scene, click on `LightmapGI` and click `Bake Lightmap`.
 3. That's it!
