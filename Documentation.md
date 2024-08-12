@@ -1,0 +1,1 @@
+This project allows you start working on your game with the Source Engine development pipeline by using Hammer++
