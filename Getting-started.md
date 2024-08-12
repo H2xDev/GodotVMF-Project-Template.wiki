@@ -22,6 +22,10 @@ Clone this repo and open the project in Godot to precache all imports. You also 
 cd <your-project-path>
 godot -e # launch godot in editor mode
 ```
+### The demo assets license notes
+- All sounds of the demo map are from [Splice](https://splice.com/). If you want to use sounds from this demo (except music) you should buy them first there.
+- The materials used in the demo map created by Eduard "MyCbEH" Rostovtsev and used under [CC-BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) and measure texures by [Kenney](https://kenney.nl/).
+- Music from the demo map created by Radik Khamatdinov under license [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 ## Setting Hammer++ up
 The project template provides ready-to-use a source engine project in `hammer_project` folder that you'll use for map creation. It is already has measure textures by [Kenney](https://kenney.nl/).
