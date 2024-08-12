@@ -16,7 +16,7 @@ scoop install extras/godot
 brew install godot
 ```
 
-## Preparation
+## Project Preparation
 Clone this repo and open the project in Godot to precache all imports. You also can open the project via terminal:
 ```sh
 cd <your-project-path>
