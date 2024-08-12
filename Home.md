@@ -12,3 +12,4 @@ This project allows you start working on your game with the Source Engine develo
 - [Getting Started](./Getting-started)
 - [Supported entities](./Supported-entities)
 - [Development pipelines for Materials](./Development-pipelines-for-Materials)
+- [Working with sounds](./Working-with-sounds)
