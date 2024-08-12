@@ -2,4 +2,4 @@
 - [Getting Started](./Getting-started)
 - [Supported entities](./Supported-entities)
 - [Development pipelines for Materials](./Development-pipelines-for-Materials)
-- [Working with sounds][./Working-with-sounds]
+- [Working with sounds](./Working-with-sounds)
