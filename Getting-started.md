@@ -68,3 +68,6 @@ In case you finished your map you'll need to finalize it by baking lightmaps and
 2. Open the built scene, click on `LightmapGI` and click `Bake Lightmap`.
 3. That's it!
 
+### Building settings
+There's a folder called `build_presets` that contains presets for `LightmapGI` and `WorldEnvironment`.
+
