@@ -7,3 +7,5 @@ In this pipeline you should set material import mode to `3` in `vmf.config.json`
 
 ## Default Pipeline
 This pipeline means that you should create VMT/VTF textures and place them into `hammer_project` and during map import the importer will convert all used VMT/VTF into Godot material. Once the materials imported you can set them up further by adding displacement/ambient occlusion/detail/roughness/metallic map.
+
+> If you changed texture of some material you should remove the whole material to make the importer import it again or replace the texture manually.
