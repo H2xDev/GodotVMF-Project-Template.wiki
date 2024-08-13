@@ -9,8 +9,8 @@ The project template is a starting point for creating a new Godot project with u
 
 # Contents
 
-- [Getting Started](./Getting-started)
+- [Getting started](./Getting-started)
 - [Supported entities](./Supported-entities)
 - [Development pipelines for Materials](./Development-pipelines-for-Materials)
 - [Working with sounds](./Working-with-sounds)
-- [Mapping Notes](./Mapping-Notes)
+- [Mapping notes](./Mapping-Notes)
