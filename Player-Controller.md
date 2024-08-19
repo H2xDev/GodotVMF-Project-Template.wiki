@@ -36,7 +36,7 @@ The whole movement system is placed in `player.gd` and has several exported prop
 - mouse_sensitivity 
 - interaction_distance - the maximum distance the player can interact with items
 
-
 ## Player processors
 The player controller has two processors:
-- Pickup
+- Pickup Processor - `pickup_processor.gd` handles picking up ability
+- Footstep Processor - `footstep_processor.gd` handles footsteps sounds of the player
