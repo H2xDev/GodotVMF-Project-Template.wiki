@@ -1,4 +1,4 @@
-This is a list of entities from base.fgd/halflife2.fgd that already implemented (some of them not completely). You can use them as examples of entities implementation in case you want create your own entities. More about entities development you can read [here](https://github.com/H2xDev/GodotVMF/blob/master/docs/entities.md).
+This is a list of entities from base.fgd/halflife2.fgd that already implemented (some of them not completely). You can use them as examples of entities implementation in case you want create your own entities. More about entities development you can read [here](https://github.com/H2xDev/GodotVMF/blob/develop/docs/entities.md).
 | Entity | Implementation State | Notes |
 | --- | --- | --- |
 | ambient_generic | Implemented | |
