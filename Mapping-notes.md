@@ -8,6 +8,6 @@ Actually Godot uses sky panoramas instead of skyboxes. All skies should be place
 ## Instances
 The importer supports instances. If you have some geometry that you use  repeatedly - select this geometry, Right Mouse Click -> Create Instance from Selection. All instances will be imported into `res://instances` folder.
 
-> Keep in mind that in case you changed some instance you need to reimport it in Godot.
+> Keep in mind that in case you changed some instance you need to open the instance's scene and reimport it in Godot by click "Import" in the inspector.
 
 ![image](https://github.com/user-attachments/assets/ac0012b3-feec-4848-8d8b-8d43ad18e29a)
