@@ -1,5 +1,5 @@
 ## Where should you store the sounds?
-All sounds of your project should be placed in `hammer_project/sound/` folder to be able to preview them in Hammer++. It's not necessary for sounds that won't be used in maps but it's better to keep all sounds in one place, right? ;)
+All sounds of your project should be placed in `res://sound/` folder to be able to preview them in Hammer++. It's not necessary for sounds that won't be used in maps but it's better to keep all sounds in one place, right? ;)
 
 > Keep in mind that new sounds should be imported/precached by Godot Engine otherwise they won't work.
 
